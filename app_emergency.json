@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-22",
   "modules": [
     {
       "icon": "build",
@@ -745,154 +745,154 @@
           "items": [
             {
               "name": {
-                "sk": "Rakúsko (AT) — 1.902 €",
-                "en": "Austria (AT) — 1.902 €",
-                "de": "Österreich (AT) — 1.902 €",
-                "cs": "Rakousko (AT) — 1.902 €",
-                "hu": "Ausztria (AT) — 1.902 €"
+                "sk": "Rakúsko (AT) — 1.920 €",
+                "en": "Austria (AT) — 1.920 €",
+                "de": "Österreich (AT) — 1.920 €",
+                "cs": "Rakousko (AT) — 1.920 €",
+                "hu": "Ausztria (AT) — 1.920 €"
               },
               "country": "AT",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Belgicko (BE) — 2.117 €",
-                "en": "Belgium (BE) — 2.117 €",
-                "de": "Belgien (BE) — 2.117 €",
-                "cs": "Belgie (BE) — 2.117 €",
-                "hu": "Belgium (BE) — 2.117 €"
+                "sk": "Belgicko (BE) — 1.992 €",
+                "en": "Belgium (BE) — 1.992 €",
+                "de": "Belgien (BE) — 1.992 €",
+                "cs": "Belgie (BE) — 1.992 €",
+                "hu": "Belgium (BE) — 1.992 €"
               },
               "country": "BE",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Bulharsko (BG) — 1.780 €",
-                "en": "Bulgaria (BG) — 1.780 €",
-                "de": "Bulgarien (BG) — 1.780 €",
-                "cs": "Bulharsko (BG) — 1.780 €",
-                "hu": "Bulgária (BG) — 1.780 €"
+                "sk": "Bulharsko (BG) — 1.762 €",
+                "en": "Bulgaria (BG) — 1.762 €",
+                "de": "Bulgarien (BG) — 1.762 €",
+                "cs": "Bulharsko (BG) — 1.762 €",
+                "hu": "Bulgária (BG) — 1.762 €"
               },
               "country": "BG",
               "isHot": false
             },
             {
               "name": {
-                "sk": "Chorvátsko (HR) — 1.946 €",
-                "en": "Croatia (HR) — 1.946 €",
-                "de": "Kroatien (HR) — 1.946 €",
-                "cs": "Chorvatsko (HR) — 1.946 €",
-                "hu": "Horvátország (HR) — 1.946 €"
+                "sk": "Chorvátsko (HR) — 1.849 €",
+                "en": "Croatia (HR) — 1.849 €",
+                "de": "Kroatien (HR) — 1.849 €",
+                "cs": "Chorvatsko (HR) — 1.849 €",
+                "hu": "Horvátország (HR) — 1.849 €"
               },
               "country": "HR",
-              "isHot": true
+              "isHot": false
             },
             {
               "name": {
-                "sk": "Francúzsko (FR) — 2.020 €",
-                "en": "France (FR) — 2.020 €",
-                "de": "Frankreich (FR) — 2.020 €",
-                "cs": "Francie (FR) — 2.020 €",
-                "hu": "Franciaország (FR) — 2.020 €"
+                "sk": "Francúzsko (FR) — 1.974 €",
+                "en": "France (FR) — 1.974 €",
+                "de": "Frankreich (FR) — 1.974 €",
+                "cs": "Francie (FR) — 1.974 €",
+                "hu": "Franciaország (FR) — 1.974 €"
               },
               "country": "FR",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Nemecko (DE) — 2.096 €",
-                "en": "Germany (DE) — 2.096 €",
-                "de": "Deutschland (DE) — 2.096 €",
-                "cs": "Německo (DE) — 2.096 €",
-                "hu": "Németország (DE) — 2.096 €"
+                "sk": "Nemecko (DE) — 2.084 €",
+                "en": "Germany (DE) — 2.084 €",
+                "de": "Deutschland (DE) — 2.084 €",
+                "cs": "Německo (DE) — 2.084 €",
+                "hu": "Németország (DE) — 2.084 €"
               },
               "country": "DE",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Maďarsko (HU) — 1.877 €",
-                "en": "Hungary (HU) — 1.877 €",
-                "de": "Ungarn (HU) — 1.877 €",
-                "cs": "Maďarsko (HU) — 1.877 €",
-                "hu": "Magyarország (HU) — 1.877 €"
+                "sk": "Maďarsko (HU) — 1.863 €",
+                "en": "Hungary (HU) — 1.863 €",
+                "de": "Ungarn (HU) — 1.863 €",
+                "cs": "Maďarsko (HU) — 1.863 €",
+                "hu": "Magyarország (HU) — 1.863 €"
               },
               "country": "HU",
               "isHot": false
             },
             {
               "name": {
-                "sk": "Taliansko (IT) — 2.191 €",
-                "en": "Italy (IT) — 2.191 €",
-                "de": "Italien (IT) — 2.191 €",
-                "cs": "Itálie (IT) — 2.191 €",
-                "hu": "Olaszország (IT) — 2.191 €"
+                "sk": "Taliansko (IT) — 2.169 €",
+                "en": "Italy (IT) — 2.169 €",
+                "de": "Italien (IT) — 2.169 €",
+                "cs": "Itálie (IT) — 2.169 €",
+                "hu": "Olaszország (IT) — 2.169 €"
               },
               "country": "IT",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Holandsko (NL) — 2.221 €",
-                "en": "Netherlands (NL) — 2.221 €",
-                "de": "Niederlande (NL) — 2.221 €",
-                "cs": "Nizozemsko (NL) — 2.221 €",
-                "hu": "Hollandia (NL) — 2.221 €"
+                "sk": "Holandsko (NL) — 2.154 €",
+                "en": "Netherlands (NL) — 2.154 €",
+                "de": "Niederlande (NL) — 2.154 €",
+                "cs": "Nizozemsko (NL) — 2.154 €",
+                "hu": "Hollandia (NL) — 2.154 €"
               },
               "country": "NL",
               "isHot": true
             },
             {
               "name": {
-                "sk": "Poľsko (PL) — 1.634 €",
-                "en": "Poland (PL) — 1.634 €",
-                "de": "Polen (PL) — 1.634 €",
-                "cs": "Polsko (PL) — 1.634 €",
-                "hu": "Lengyelország (PL) — 1.634 €"
+                "sk": "Poľsko (PL) — 1.592 €",
+                "en": "Poland (PL) — 1.592 €",
+                "de": "Polen (PL) — 1.592 €",
+                "cs": "Polsko (PL) — 1.592 €",
+                "hu": "Lengyelország (PL) — 1.592 €"
               },
               "country": "PL",
               "isHot": false
             },
             {
               "name": {
-                "sk": "Rumunsko (RO) — 1.930 €",
-                "en": "Romania (RO) — 1.930 €",
-                "de": "Rumänien (RO) — 1.930 €",
-                "cs": "Rumunsko (RO) — 1.930 €",
-                "hu": "Románia (RO) — 1.930 €"
+                "sk": "Rumunsko (RO) — 1.890 €",
+                "en": "Romania (RO) — 1.890 €",
+                "de": "Rumänien (RO) — 1.890 €",
+                "cs": "Rumunsko (RO) — 1.890 €",
+                "hu": "Románia (RO) — 1.890 €"
               },
               "country": "RO",
-              "isHot": true
+              "isHot": false
             },
             {
               "name": {
-                "sk": "Slovensko (SK) — 1.855 €",
-                "en": "Slovakia (SK) — 1.855 €",
-                "de": "Slowakei (SK) — 1.855 €",
-                "cs": "Slovensko (SK) — 1.855 €",
-                "hu": "Szlovákia (SK) — 1.855 €"
+                "sk": "Slovensko (SK) — 1.813 €",
+                "en": "Slovakia (SK) — 1.813 €",
+                "de": "Slowakei (SK) — 1.813 €",
+                "cs": "Slovensko (SK) — 1.813 €",
+                "hu": "Szlovákia (SK) — 1.813 €"
               },
               "country": "SK",
               "isHot": false
             },
             {
               "name": {
-                "sk": "Slovinsko (SI) — 1.667 €",
-                "en": "Slovenia (SI) — 1.667 €",
-                "de": "Slowenien (SI) — 1.667 €",
-                "cs": "Slovinsko (SI) — 1.667 €",
-                "hu": "Szlovénia (SI) — 1.667 €"
+                "sk": "Slovinsko (SI) — 1.678 €",
+                "en": "Slovenia (SI) — 1.678 €",
+                "de": "Slowenien (SI) — 1.678 €",
+                "cs": "Slovinsko (SI) — 1.678 €",
+                "hu": "Szlovénia (SI) — 1.678 €"
               },
               "country": "SI",
               "isHot": false
             },
             {
               "name": {
-                "sk": "Španielsko (ES) — 1.709 €",
-                "en": "Spain (ES) — 1.709 €",
-                "de": "Spanien (ES) — 1.709 €",
-                "cs": "Španělsko (ES) — 1.709 €",
-                "hu": "Spanyolország (ES) — 1.709 €"
+                "sk": "Španielsko (ES) — 1.639 €",
+                "en": "Spain (ES) — 1.639 €",
+                "de": "Spanien (ES) — 1.639 €",
+                "cs": "Španělsko (ES) — 1.639 €",
+                "hu": "Spanyolország (ES) — 1.639 €"
               },
               "country": "ES",
               "isHot": false
